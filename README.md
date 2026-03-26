@@ -399,10 +399,6 @@ There are a few strong opinions:
 - It is okay being specific instead of abstracting prematurely.
 - It treats geometry, transforms, and rendering as elegant core primitives instead of incidental plumbing.
 
-That is a good foundation for a custom engine. Small engines become compelling when they are coherent, not when they imitate larger engines badly.
-
-Tinyworld already feels coherent.
-
 ## Extensions
 
 A few things i'd like to add soon:
