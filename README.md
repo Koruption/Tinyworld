@@ -1,6 +1,6 @@
 # Tinyworld
 
-Tinyworld is a small component-based 2D engine built inside with Svelte and Canvas2s. It is opinionated, geometric, and intentionally lightweight: scene graphs, runtime component contracts, transform inheritance, rendering, collision, and demo gameplay all live in a compact TypeScript codebase.
+Tinyworld is a small component-based 2D engine built with Svelte and Canvas2D. It is opinionated, geometric, and intentionally lightweight: scene graphs, runtime component contracts, transform inheritance, rendering, collision, and demo gameplay all live in a compact TypeScript codebase.
 
 This project is not trying to be a general-purpose AAA engine. It is trying to be expressive, hackable, and fun to extend. That said, it's design is heavily influenced by the Unity engine with some semantics borrowed from Unreal.
 
