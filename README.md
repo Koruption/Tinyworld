@@ -4,6 +4,8 @@ Tinyworld is a small component-based 2D engine built inside with Svelte and Canv
 
 This project is not trying to be a general-purpose AAA engine. It is trying to be expressive, hackable, and fun to extend. That said, it's design is heavily influenced by the Unity engine with some semantics borrowed from Unreal.
 
+<img src="https://raw.githubusercontent.com/Koruption/Tinyworld/refs/heads/main/game_of_life_demo.png" />
+
 ## Overview
 
 At a high level, Tinyworld is built around a few core ideas:
