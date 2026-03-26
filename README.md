@@ -20,7 +20,7 @@ At a high level, Tinyworld is built around a few core ideas:
 - `Scene` flattens object graphs into a linear runtime view without losing parent-child semantics.
 - `World` owns the main loop, scene switching, and system lifecycle.
 
-The result is an engine that feels composition-first:
+So we get things that are composition-first:
 
 - `Transform + RectangleMesh + RectRenderer` gives you a visible rectangle.
 - `Transform + RectangleMesh + BoxCollider` gives you collision geometry.
@@ -143,7 +143,7 @@ export abstract class Collider extends Component {}
 
 The decorator stores metadata. `GameObject` enforces it at runtime when components are attached and when starts are processed.
 
-This is one of the engine's nicest ergonomics wins: components can say what they need, and wiring mistakes fail loudly instead of turning into mysterious `undefined` behavior later.
+> Components can say what they need, and wiring mistakes fail loudly instead of turning into mysterious `undefined` behavior later.
 
 ## Transforms
 
@@ -225,7 +225,7 @@ What exists today:
   - `active`: boundary / wall behavior
 - basic overlap resolution for active colliders
 
-This is intentionally lightweight. It is not a full physics engine, but it is absolutely in "physics-ish runtime behavior" territory.
+This is intentionally lightweight. It is not a full physics engine, but it is adjacent.
 
 The current collision model is best understood as:
 
